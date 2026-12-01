@@ -1,0 +1,84 @@
+{
+  "repo": "Alienware-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Alienware Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Alienware Laptop (9 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "alienware"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Alienware/15/R4",
+      "slug": "alienware-15-r4-efi",
+      "title_en": "Alienware 15 R4",
+      "folder": "Alienware-15-R4",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Alienware/17/17",
+      "slug": "alienware-17-efi",
+      "title_en": "Alienware 17",
+      "folder": "Alienware-17",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Alienware/17/17 R2",
+      "slug": "alienware-17-r2-efi",
+      "title_en": "Alienware 17 R2",
+      "folder": "Alienware-17-R2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Alienware/17/17 R4 4K",
+      "slug": "alienware-17-r4-4k-efi",
+      "title_en": "Alienware 17 R4 4K",
+      "folder": "Alienware-17-R4-4K",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Alienware/17/17 R5",
+      "slug": "alienware-17-r5-efi",
+      "title_en": "Alienware 17 R5",
+      "folder": "Alienware-17-R5",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Alienware/m15/R2",
+      "slug": "alienware-m15-r2-efi",
+      "title_en": "Alienware m15 R2",
+      "folder": "Alienware-m15-R2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Alienware/m17/m17",
+      "slug": "alienware-m17-efi",
+      "title_en": "Alienware m17",
+      "folder": "Alienware-m17",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Alienware/m17/R2",
+      "slug": "alienware-m17-r2-efi",
+      "title_en": "Alienware m17 R2",
+      "folder": "Alienware-m17-R2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Alienware/m17/m17x R4",
+      "slug": "alienware-m17x-r4-efi",
+      "title_en": "Alienware m17x R4",
+      "folder": "Alienware-m17x-R4",
+      "version": "1.0.8"
+    }
+  ]
+}

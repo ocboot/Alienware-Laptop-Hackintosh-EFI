@@ -1,0 +1,13 @@
+在OC引导页处，按空格，选modGRUBShell,进入shell命令行
+
+输入
+setup_var_3 0xA27 0x2
+后按回车，修改dvmt为64mb。
+
+输入
+setup_var_3 0xA28 0x3
+后按回车
+
+再输入reboot之后回车重启
+
+以上两个必改，注意命令不要输错，否则可能损坏bios。
