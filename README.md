@@ -17,15 +17,15 @@
 
 ## Supported Models
 
-- **Alienware 15 R4** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-15-R4-EFI.7z) · [Details](https://ocboot.com/alienware-15-r4-efi/)
-- **Alienware 17** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-17-EFI.7z) · [Details](https://ocboot.com/alienware-17-efi/)
-- **Alienware 17 R2** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-17-R2-EFI.7z) · [Details](https://ocboot.com/alienware-17-r2-efi/)
-- **Alienware 17 R4 4K** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-17-R4-4K-EFI.7z) · [Details](https://ocboot.com/alienware-17-r4-4k-efi/)
-- **Alienware 17 R5** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-17-R5-EFI.7z) · [Details](https://ocboot.com/alienware-17-r5-efi/)
-- **Alienware m15 R2** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-m15-R2-EFI.7z) · [Details](https://ocboot.com/alienware-m15-r2-efi/)
-- **Alienware m17** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-m17-EFI.7z) · [Details](https://ocboot.com/alienware-m17-efi/)
-- **Alienware m17 R2** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-m17-R2-EFI.7z) · [Details](https://ocboot.com/alienware-m17-r2-efi/)
-- **Alienware m17x R4** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-m17x-R4-EFI.7z) · [Details](https://ocboot.com/alienware-m17x-r4-efi/)
+- **Alienware 15 R4** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-15-R4-EFI.7z) · [Details](https://ocboot.com/alienware-15-r4-hackintosh-efi/)
+- **Alienware 17** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-17-EFI.7z) · [Details](https://ocboot.com/alienware-17-hackintosh-efi/)
+- **Alienware 17 R2** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-17-R2-EFI.7z) · [Details](https://ocboot.com/alienware-17-r2-hackintosh-efi/)
+- **Alienware 17 R4 4K** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-17-R4-4K-EFI.7z) · [Details](https://ocboot.com/alienware-17-r4-4k-hackintosh-efi/)
+- **Alienware 17 R5** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-17-R5-EFI.7z) · [Details](https://ocboot.com/alienware-17-r5-hackintosh-efi/)
+- **Alienware m15 R2** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-m15-R2-EFI.7z) · [Details](https://ocboot.com/alienware-m15-r2-hackintosh-efi/)
+- **Alienware m17** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-m17-EFI.7z) · [Details](https://ocboot.com/alienware-m17-hackintosh-efi/)
+- **Alienware m17 R2** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-m17-R2-EFI.7z) · [Details](https://ocboot.com/alienware-m17-r2-hackintosh-efi/)
+- **Alienware m17x R4** — [EFI Download](https://github.com/ocboot/Alienware-Laptop-Hackintosh-EFI/releases/download/latest/Alienware-m17x-R4-EFI.7z) · [Details](https://ocboot.com/alienware-m17x-r4-hackintosh-efi/)
 
 ## Installation Guide
 
